@@ -1,0 +1,8 @@
+:root{--bg:#f7f7fb;--accent:#4f46e5}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;margin:0;background:var(--bg);color:#111}
+.app{max-width:900px;margin:32px auto;padding:16px}
+.header h1{margin:0 0 16px}
+.counter, .todolist{background:white;padding:12px;border-radius:8px;margin-bottom:12px}
+button{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+button:active{opacity:.9}
+input{padding:8px;border-radius:6px;border:1px solid #ddd;margin-right:8px}
